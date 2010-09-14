@@ -1,5 +1,1 @@
-UUID.js: The RFC-compliant UUID generator for JavaScript.
-
-Usage examples are written in "README.pod":http://github.com/LiosK/UUID.js/blob/master/README.pod
-
-API reference is available at "http://lab.liosk.net/uuid_js/doc/":http://lab.liosk.net/uuid_js/doc/
+Welcome to the UUID.js wiki!
