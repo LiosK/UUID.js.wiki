@@ -15,4 +15,4 @@ UUID.js library generates an RFC 4122 compliant Universally Unique IDentifier (U
 # SEE ALSO
 
 * [README.md](https://github.com/LiosK/UUID.js/blob/master/README.md)
-* [API Document](https://liosk.github.io/UUID.js/doc/symbols/UUID.html)
+* [API Document](https://liosk.github.io/UUID.js/doc/)
