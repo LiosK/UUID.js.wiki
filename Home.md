@@ -22,5 +22,5 @@ UUID.js is a JavaScript/ECMAScript library to generate RFC 4122 compliant Univer
 
 # SEE ALSO
 
-* [README.md](https://github.com/LiosK/UUID.js/blob/master/README.md)
-* [API Document](https://liosk.github.io/UUID.js/doc/)
+* [GitHub Repository](https://github.com/LiosK/UUID.js)
+* [API Documentation](https://liosk.github.io/UUID.js/doc/)
