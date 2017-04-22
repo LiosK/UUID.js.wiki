@@ -2,7 +2,7 @@
 
 UUID.js - RFC-compliant UUID Generator for JavaScript
 
-# SYNOPSYS
+# SYNOPSIS
 
 ```html
 <!-- HTML5 -->
