@@ -1,16 +1,24 @@
 # NAME
 
-UUID.js - The RFC-compliant UUID generator for JavaScript.
+UUID.js - RFC-compliant UUID Generator for JavaScript
 
 # SYNOPSYS
 
+```html
+<!-- HTML5 -->
+<script src="src/uuid.js"></script>
+<script> var uuid = UUID.generate(); </script>
+```
+
 ```javascript
-var uuid = UUID.generate();
+// Node.js
+let UUID = require("uuidjs")
+let uuid = UUID.generate()
 ```
 
 # DESCRIPTION
 
-UUID.js library generates an RFC 4122 compliant Universally Unique IDentifier (UUID).
+UUID.js is a JavaScript/ECMAScript library to generate RFC 4122 compliant Universally Unique IDentifiers (UUIDs). This library supports both version 4 UUIDs (UUIDs from random numbers) and version 1 UUIDs (time-based UUIDs), and provides an object-oriented interface to print a generated or parsed UUID in a variety of forms.
 
 # SEE ALSO
 
