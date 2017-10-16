@@ -12,8 +12,15 @@ UUID.js - RFC-compliant UUID Generator for JavaScript
 
 ```javascript
 // Node.js
-let UUID = require("uuidjs")
-let uuid = UUID.generate()
+let UUID = require("uuidjs");
+let uuid = UUID.generate();
+```
+
+```typescript
+// TypeScript
+import * as UUID from "uuidjs";
+let str: string = UUID.generate();
+let obj: UUID.UUID = UUID.genV4();
 ```
 
 # DESCRIPTION
@@ -22,5 +29,8 @@ UUID.js is a JavaScript/ECMAScript library to generate RFC 4122 compliant Univer
 
 # SEE ALSO
 
+* [RFC 4122](https://www.ietf.org/rfc/rfc4122.txt)
 * [GitHub Repository](https://github.com/LiosK/UUID.js)
+* [npm Package](https://www.npmjs.com/package/uuidjs)
 * [API Documentation](https://liosk.github.io/UUID.js/doc/)
+* [Run test cases on your browser](https://liosk.github.io/UUID.js/test/test.uuid.js.html)
